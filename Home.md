@@ -15,3 +15,8 @@ Electronic circuit diagram
 
 ![c](https://user-images.githubusercontent.com/96572285/155190079-38aa37a4-82b5-480b-a892-1e7692488041.png)
 
+
+
+
+
+flow chart
