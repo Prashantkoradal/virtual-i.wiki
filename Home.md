@@ -1,3 +1,4 @@
+bill of materials 
 |     Sl.no.     |      Name of the components     |     Quantity|price     |     specification     |
 |---|---|----|---|---|
 |1|Display screen|1|220 rs |16*2|
@@ -6,4 +7,11 @@
 |6|plywood|
 |7|Wheeel|4|105|
 |8|Dc motor|2|125|150 rpm -12V|
-# 
+
+
+
+
+Electronic circuit diagram
+
+![c](https://user-images.githubusercontent.com/96572285/155190079-38aa37a4-82b5-480b-a892-1e7692488041.png)
+
